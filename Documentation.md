@@ -3,4 +3,4 @@ Here you will find the documentation for each of the possible functions and clas
 
 ## Categories
 ### Distributions
-* Beta Distribution
+* [Beta distribution](https://github.com/estebanz01/ruby-statistics/wiki/Beta-Distribution)
