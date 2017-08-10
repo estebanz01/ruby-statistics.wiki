@@ -1,0 +1,35 @@
+## Instance methods
+### Probability density function
+It returns the density for the specified value.
+```ruby
+[44] pry(main)> normal_dist = Distribution::Normal.new(0, 0.447)
+=> #<Statistics::Distribution::Normal:0x007fdfcbe9ff40 @mean=0.0, @standard_deviation=0.447, @variance=0.19980900000000001>
+[45] pry(main)> result = (-5..5).map do |number|
+[45] pry(main)*   normal_dist.density_function(number)
+[45] pry(main)* end  
+=> [6.042973541185679e-28,
+ 3.649365471962887e-18,
+ 1.477868786619915e-10,
+ 4.013342708303908e-05,
+ 0.07308503658363669,
+ 0.8924883230457107,
+ 0.07308503658363669,
+ 4.013342708303908e-05,
+ 1.477868786619915e-10,
+ 3.649365471962887e-18,
+ 6.042973541185679e-28]
+```
+
+### Variance
+It returns the expected variance for the normal distribution. It is the standard deviation to the second power.
+```ruby
+[56] pry(main)> normal_dist.variance
+=> 0.19980900000000001
+```
+
+### Mode
+It is an alias method to the mean accessor.
+```ruby
+[57] pry(main)> normal_dist.mode
+=> 0.0
+```
