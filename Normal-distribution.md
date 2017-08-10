@@ -33,3 +33,6 @@ It is an alias method to the mean accessor.
 [57] pry(main)> normal_dist.mode
 => 0.0
 ```
+
+# Standard Normal Distribution
+This distribution is a normal distribution with `mean = 0` and `standard_deviation = 1`. It is defined as a class that inherits from Normal distribution. It contains the same methods as the Normal distribution. The Probability Density function is an override method with the generalization of the normal PDF.
