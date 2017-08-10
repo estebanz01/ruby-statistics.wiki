@@ -21,7 +21,7 @@ It is the maximum value between `degrees_of_freedom - 2` and zero.
 ```ruby
 [61] pry(main)> chi_sq.mode
 => 1
-``
+```
 
 ### Variance
 It is two times `degrees_of_freedom`.
