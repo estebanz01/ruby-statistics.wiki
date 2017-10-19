@@ -1,6 +1,6 @@
 ## Instance methods
 ### Cumulative function
-It calculates the probability `P(x <= X)` for an specified X. This method is an implementation of the lower incomplete gamma function.
+It calculates the probability `P(x <= X)` for an specified X. This method uses the lower incomplete gamma function to do the expected calculation.
 
 ```ruby
 [47] pry(main)> Distribution::ChiSquared.new(4)
