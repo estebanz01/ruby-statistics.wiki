@@ -1,4 +1,14 @@
 ## Instance methods
+### Cumulative function
+It returns the probability `P(x <= X)` for an specified X.
+
+```ruby
+[64] pry(main)> Distribution::Normal.new(3, 4)
+=> #<Statistics::Distribution::Normal:0x0000000001b774c8 @mean=3.0, @standard_deviation=4.0, @variance=16.0>
+[65] pry(main)> Distribution::Normal.new(3, 4).cumulative_function(9)
+=> 0.9331927987311419
+```
+
 ### Probability density function
 It returns the density for the specified value.
 ```ruby
