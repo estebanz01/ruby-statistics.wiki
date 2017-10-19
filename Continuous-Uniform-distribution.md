@@ -1,4 +1,18 @@
 ## Instance methods
+### Cumulative function
+It calculates the probability `P(x <= X)` for an specified X, based on the left/right values specified at initialization time. If the specified value X <= left, then the result is zero. If the specified value X >= right, it returns one.
+
+```ruby
+[78] pry(main)> Distribution::Uniform.new(3,4)
+=> #<Statistics::Distribution::Uniform:0x00000000019d4fd0 @left=3.0, @right=4.0>
+[79] pry(main)> Distribution::Uniform.new(3,4).cumulative_function(2)
+=> 0
+[80] pry(main)> Distribution::Uniform.new(3,4).cumulative_function(3.5)
+=> 0.5
+[81] pry(main)> Distribution::Uniform.new(3,4).cumulative_function(5)
+=> 1
+```
+
 ### Probability density function
 Given an interval at initialize time, calculate the density for the specified value that belongs to the interval.
 If the value is outside the given internal, it returns zero.
