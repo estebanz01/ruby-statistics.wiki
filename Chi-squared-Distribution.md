@@ -1,4 +1,14 @@
 ## Instance methods
+### Cumulative function
+It calculates the probability `P(x <= X)` for an specified X. This method is an implementation of the lower incomplete gamma function.
+
+```ruby
+[47] pry(main)> Distribution::ChiSquared.new(4)
+=> #<Statistics::Distribution::ChiSquared:0x00000000019e5e20 @degrees_of_freedom=4>
+[48] pry(main)> Distribution::ChiSquared.new(4).cumulative_function(2)
+=> 0.2642533819718204
+```
+
 ### Probability Density function
 It calculates the density for the specified value, based the degrees of freedom specified at initialize time.
 ```ruby
