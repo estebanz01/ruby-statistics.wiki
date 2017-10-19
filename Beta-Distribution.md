@@ -1,20 +1,20 @@
 # Beta Distribution
-
-## Class methods
-### Beta function
-It calculates the beta function for any particular `x` and `y` values.
-```ruby
-irb(main):005:0> alpha = rand(-5..5)
-=> 3
-irb(main):006:0> beta = rand(-5..5)
-=> 4
-irb(main):007:0> Statistics::Distribution::Beta.beta_function(alpha, beta)
-=> 0.016666666666666666
-irb(main):009:0> Statistics::Distribution::Beta.beta_function(rand(1..3), rand(1..3))
-=> 1
-```
-
 ## Instance Methods
+### Cumulative Function
+it returns the probability `P(x <= X)` for an specified 0.0 <= X < 1. For values X >= 1 it returns 1.0.
+
+Keep in mind that this function is just a wrapper around `Math.incomplete_beta_function(alpha, beta, X)`.
+
+```ruby
+21] pry(main)> Distribution::Beta.new(2,3)
+=> #<Statistics::Distribution::Beta:0x0000000001a500b8 @alpha=2.0, @beta=3.0>
+[22] pry(main)> Distribution::Beta.new(2,3).cumulative_function(0.5)
+=> 0.6875
+[23] pry(main)> Distribution::Beta.new(2,3).cumulative_function(1.0)
+=> 1.0
+[24] pry(main)> Distribution::Beta.new(2,3).cumulative_function(-1.0)
+=> nil
+```
 ### Probability Density Function
 It calculates the density for the specified value. If the value is greater than 1 or less than 0, it will default to zero.
 ```ruby
