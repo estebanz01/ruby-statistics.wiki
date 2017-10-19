@@ -16,3 +16,5 @@ Here you will find the documentation for each of the possible functions and clas
 
 
 ### Significance tests
+  * [Student's T-test](https://github.com/estebanz01/ruby-statistics/wiki/Student's-T-test)
+  * [One way ANOVA and F-Test](https://github.com/estebanz01/ruby-statistics/wiki/One-way-ANOVA-and-F-Test)
