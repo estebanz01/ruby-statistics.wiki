@@ -3,10 +3,16 @@ Here you will find the documentation for each of the possible functions and clas
 
 ## Categories
 ### Distributions
-  * [Continuous Uniform distribution](https://github.com/estebanz01/ruby-statistics/wiki/Continuous-Uniform-distribution)
+  * [Beta distribution](https://github.com/estebanz01/ruby-statistics/wiki/Beta-Distribution)
+  * [Binomial distribution](https://github.com/estebanz01/ruby-statistics/wiki/Binomial-Distribution)
+  * [Chi-squared distribution](https://github.com/estebanz01/ruby-statistics/wiki/Chi-squared-Distribution)
+  * [F distribution](https://github.com/estebanz01/ruby-statistics/wiki/F-Distribution)
   * [Normal distribution](https://github.com/estebanz01/ruby-statistics/wiki/Normal-distribution)
   * [Standard Normal distribution](https://github.com/estebanz01/ruby-statistics/wiki/Normal-distribution#standard-normal-distribution)
-  * [Beta distribution](https://github.com/estebanz01/ruby-statistics/wiki/Beta-Distribution)
-  * [Chi-squared distribution](https://github.com/estebanz01/ruby-statistics/wiki/Chi-squared-Distribution)
+  * [Poisson distribution](https://github.com/estebanz01/ruby-statistics/wiki/Poisson-distribution)
   * [T-Student distribution](https://github.com/estebanz01/ruby-statistics/wiki/T-student-distribution)
-  * [F distribution](https://github.com/estebanz01/ruby-statistics/wiki/F-Distribution)
+  * [Continuous Uniform distribution](https://github.com/estebanz01/ruby-statistics/wiki/Continuous-Uniform-distribution)
+  * [Weibull distribution](https://github.com/estebanz01/ruby-statistics/wiki/Weibull-distribution)
+
+
+### Significance tests
