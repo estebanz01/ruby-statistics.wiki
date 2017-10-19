@@ -1,4 +1,12 @@
 ## Instance methods
+### Cumulative function
+It returns the probability `P(x <= X)` for an specified X. It uses the incomplete beta function to do the math.
+
+```ruby
+[59] pry(main)> Distribution::F.new(3, 4).cumulative_function(2)
+=> 0.7436128024708638
+```
+
 ### Probability density function
 It returns the density for the specified value, according to the F distribution. If any of the degrees of freedom specified at initialize time is zero, the density is not defined.
 ```ruby
