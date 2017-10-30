@@ -16,5 +16,8 @@ Here you will find the documentation for each of the possible functions and clas
 
 
 ### Statistical tests
+#### A note about p-values
+It's important to keep in mind this *bug* https://github.com/estebanz01/ruby-statistics/issues/13 conditioned by the way ruby calculates the decimal values. I hope to find a solution to that.
+
   * [Student's T-test](https://github.com/estebanz01/ruby-statistics/wiki/Student's-T-test)
   * [One way ANOVA and F-Test](https://github.com/estebanz01/ruby-statistics/wiki/One-way-ANOVA-and-F-Test)
