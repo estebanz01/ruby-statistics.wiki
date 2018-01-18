@@ -55,3 +55,19 @@ It returns the mode based on the specified scale and shape values.
 [102] pry(main)> Distribution::Weibull.new(2, 3).mode
 => 2.121320343559643
 ```
+
+### Random
+It returns a random number/sample following a Weibull distribution. You can pass two arguments:
+* `elements: #` where `#` is the size of the random sample to be generated. If not specified, `1` by default.
+* `seed: #` where `#` is any number to be used as a seed generator. If not specified, `Random.new_seed` by default.
+
+```ruby
+> weibull = Distribution::Weibull.new(5.0, 2.0)
+=> #<Statistics::Distribution::Weibull:0x0000000124dbb8 @shape=5.0, @scale=2.0>
+> weibull.random
+=> 0.672463184666854
+> weibull.random(elements: 3)
+=> [0.9465663642766572, 0.500698386530963, 0.8171442176078962]
+> weibull.random(seed: Random.new_seed)
+=> 0.6904028173180309
+```
