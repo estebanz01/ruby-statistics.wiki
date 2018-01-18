@@ -44,5 +44,21 @@ It is an alias method to the mean accessor.
 => 0.0
 ```
 
+### Random
+It returns a random number/sample following a Normal distribution. You can pass two arguments:
+* `elements: #` where `#` is the size of the random sample to be generated. If not specified, `1` by default.
+* `seed: #` where `#` is any number to be used as a seed generator. If not specified, `Random.new_seed` by default.
+
+```ruby
+> normal = Distribution::Normal.new(2,3)
+=> #<Statistics::Distribution::Normal:0x000000017bbca8 @mean=2.0, @standard_deviation=3.0, @variance=9.0>
+> normal.random
+=> 2.797637606172138
+> normal.random(elements: 3)
+=> [0.003654448083310058, 0.6652130091843838, 1.7335919585253503]
+> normal.random(seed: Random.new_seed)
+=> 2.3877425736687523
+```
+
 # Standard Normal Distribution
 This distribution is a normal distribution with `mean = 0` and `standard_deviation = 1`. It is defined as a class that inherits from Normal distribution. It contains the same methods as the Normal distribution. The Probability Density function is an override method with the generalization of the normal PDF.
