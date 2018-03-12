@@ -12,6 +12,15 @@ In the following example, the test suggest to accept the null hypothesis and rej
 => {:probability=>0.062013531328789395, :p_value=>1.8759729373424212, :alpha=>0.05, :null=>true, :alternative=>false, :confidence_level=>0.95}
 ```
 
+If the specified group has a standard deviation of 0.0, it will raise a `ZeroStdError` asking you to reconsider the samples.
+
+```ruby
+StatisticalTest::TTest.perform(alpha = 0.0, tail = :two_tail, comparison_mean = 1.0, group_to_compare = [1.0, 1.0, 1.0])
+Traceback (most recent call last):
+        1: from ruby-statistics/lib/statistics/statistical_test/t_test.rb:21:in `perform'
+Statistics::StatisticalTest::TTest::ZeroStdError (Standard deviation for the difference or group is zero. Please, reconsider sample contents)
+```
+
 In the following example, the test suggest to accept the null hypothesis and reject the alternative one.
 
 ```ruby
@@ -46,3 +55,18 @@ pry(main)> StatisticalTest::TTest.paired_test(alpha = 0.01, :one_tail, left_grou
 # Alpha of 0.01 and two tail.
 pry(main)> StatisticalTest::TTest.paired_test(alpha = 0.01, :two_tail, left_group, right_group)
 => {:probability=>0.023970339308900673, :p_value=>1.9520593213821986, :alpha=>0.01, :null=>true, :alternative=>false, :confidence_level=>0.99}
+```
+
+It will raise an `StandardError` if both groups are the same or `ZeroStdError` if the standard deviation of the difference is zero:
+
+```ruby
+StatisticalTest::TTest.paired_test(alpha = 0.01, :two_tail, [1.0, 2.0, 3.0], [1.0, 2.0, 3.0])
+Traceback (most recent call last):
+        1: from ruby-statistics/lib/statistics/statistical_test/t_test.rb:55:in `paired_test'
+StandardError (both samples are the same)
+
+StatisticalTest::TTest.paired_test(alpha = 0.01, :two_tail, [1.0, 2.0, 3.0], [2.0, 3.0, 4.0])
+Traceback (most recent call last):
+        1: from ruby-statistics/lib/statistics/statistical_test/t_test.rb:63:in `paired_test'
+Statistics::StatisticalTest::TTest::ZeroStdError (Standard deviation for the difference or group is zero. Please, reconsider sample contents)
+```
