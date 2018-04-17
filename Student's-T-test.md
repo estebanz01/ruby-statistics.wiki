@@ -9,7 +9,7 @@ In the following example, the test suggest to accept the null hypothesis and rej
 ```ruby
 # One sample test.
 [138] pry(main)> StatisticalTest::TTest.perform(alpha = 0.05, tail = :two_tail, comparison_mean = 3, group_to_compare = [1, 2, 3])
-=> {:probability=>0.062013531328789395, :p_value=>1.8759729373424212, :alpha=>0.05, :null=>true, :alternative=>false, :confidence_level=>0.95}
+=> {:t_score=>-1.732050807568877, :probability=>0.09084505690827795, :p_value=>1.8183098861834441, :alpha=>0.05, :null=>true, :alternative=>false, :confidence_level=>0.95}
 ```
 
 If the specified group has a standard deviation of 0.0, it will raise a `ZeroStdError` asking you to reconsider the samples.
@@ -26,12 +26,13 @@ In the following example, the test suggest to accept the null hypothesis and rej
 ```ruby
 # Two samples test
 [139] pry(main)> StatisticalTest::TTest.perform(alpha = 0.05, tail = :one_tail, group_one = [1, 2, 3], group_two = [4, 5, 6])
-=> {:probability=>0.005411275231304116, :p_value=>0.9945887247686959, :alpha=>0.05, :null=>true, :alternative=>false, :confidence_level=>0.95}
+=> {:t_score=>3.6742346141747673, :probability=>0.9893441794356217, :p_value=>0.010655820564378304, :alpha=>0.05, :null=>false, :alternative=>true, :confidence_level=>0.95}
 ```
 
 ## Paired T-test
 It performs a one or two tailored paired T-test. It returns a hash with the following keys:
 
+* `t_score`: it calculates the T score using the Student's T distribution cumulative function.
 * `probability`: it calculates the probability of the t statistic, using the Student's T distribution [CDF](https://github.com/estebanz01/ruby-statistics/wiki/T-student-distribution#cumulative-function).
 * `p_value`: It returns the p value, calculated as `1 - probability`.
 * `alpha`: the specified alpha value.
@@ -48,13 +49,13 @@ pry(main)> right_group
 => [0.3272414061985621, 0.2989306116723194, 0.642664937717922, 0.9476073892620895, 0.7050008194345182]
 # Alpha of 0.05 and one tail.
 pry(main)> StatisticalTest::TTest.paired_test(alpha = 0.05, :one_tail, left_group, right_group)
-=> {:probability=>0.023970339308900673, :p_value=>0.9760296606910993, :alpha=>0.05, :null=>true, :alternative=>false, :confidence_level=>0.95}
+=> {:t_score=>-2.520215812331144, :probability=>0.032670873044446366, :p_value=>0.9673291269555536, :alpha=>0.05, :null=>true, :alternative=>false, :confidence_level=>0.95}
 # alpha of 0.01 and one tail.
 pry(main)> StatisticalTest::TTest.paired_test(alpha = 0.01, :one_tail, left_group, right_group)
-=> {:probability=>0.023970339308900673, :p_value=>0.9760296606910993, :alpha=>0.01, :null=>true, :alternative=>false, :confidence_level=>0.99}
+=> {:t_score=>-2.520215812331144, :probability=>0.032670873044446366, :p_value=>0.9673291269555536, :alpha=>0.01, :null=>true, :alternative=>false, :confidence_level=>0.99}
 # Alpha of 0.01 and two tail.
 pry(main)> StatisticalTest::TTest.paired_test(alpha = 0.01, :two_tail, left_group, right_group)
-=> {:probability=>0.023970339308900673, :p_value=>1.9520593213821986, :alpha=>0.01, :null=>true, :alternative=>false, :confidence_level=>0.99}
+=> {:t_score=>-2.520215812331144, :probability=>0.032670873044446366, :p_value=>1.9346582539111072, :alpha=>0.01, :null=>true, :alternative=>false, :confidence_level=>0.99}
 ```
 
 It will raise an `StandardError` if both groups are the same or `ZeroStdError` if the standard deviation of the difference is zero:
