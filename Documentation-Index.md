@@ -3,10 +3,14 @@ Here you will find the documentation for each of the possible functions and clas
 
 ## Categories
 ### Distributions
+  * [Bernoulli distribution](https://github.com/estebanz01/ruby-statistics/wiki/Bernoulli-Distribution)
   * [Beta distribution](https://github.com/estebanz01/ruby-statistics/wiki/Beta-Distribution)
   * [Binomial distribution](https://github.com/estebanz01/ruby-statistics/wiki/Binomial-Distribution)
   * [Chi-squared distribution](https://github.com/estebanz01/ruby-statistics/wiki/Chi-squared-Distribution)
   * [F distribution](https://github.com/estebanz01/ruby-statistics/wiki/F-Distribution)
+  * [Geometric distribution](https://github.com/estebanz01/ruby-statistics/wiki/Geometric-Distribution)
+  * [LogSeries distribution](https://github.com/estebanz01/ruby-statistics/wiki/LogSeries-Distribution)
+  * [Negative Binomial distribution](https://github.com/estebanz01/ruby-statistics/wiki/Negative-Binomial-Distribution)
   * [Normal distribution](https://github.com/estebanz01/ruby-statistics/wiki/Normal-distribution)
   * [Standard Normal distribution](https://github.com/estebanz01/ruby-statistics/wiki/Normal-distribution#standard-normal-distribution)
   * [Poisson distribution](https://github.com/estebanz01/ruby-statistics/wiki/Poisson-distribution)
@@ -17,7 +21,7 @@ Here you will find the documentation for each of the possible functions and clas
 
 ### Statistical tests
 #### A note about p-values
-~~It's important to keep in mind this *bug* [#13](https://github.com/estebanz01/ruby-statistics/issues/13) conditioned by the way ruby calculates the decimal values. I hope to find a solution to that.~~ (Fixed in https://github.com/estebanz01/ruby-statistics/releases/tag/2.0.1).
+~~It's important to keep in mind this *bug* [#13](https://github.com/estebanz01/ruby-statistics/issues/13) conditioned by the way ruby calculates the decimal values. I hope to find a solution to that.~~ (Fixed in version [2.0.1](https://github.com/estebanz01/ruby-statistics/releases/tag/2.0.1)).
 
   * [Student's T-test](https://github.com/estebanz01/ruby-statistics/wiki/Student's-T-test)
   * [One way ANOVA and F-Test](https://github.com/estebanz01/ruby-statistics/wiki/One-way-ANOVA-and-F-Test)
