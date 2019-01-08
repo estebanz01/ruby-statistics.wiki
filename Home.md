@@ -28,3 +28,4 @@ Here you will find the documentation for each of the possible functions and clas
   * [One way ANOVA and F-Test](https://github.com/estebanz01/ruby-statistics/wiki/One-way-ANOVA-and-F-Test)
   * [Goodness of fit test (Chi squared Distribution)](https://github.com/estebanz01/ruby-statistics/wiki/Goodness-of-fit-Test-(Chi-squared-Distribution)).
   * [Wilcoxon Rank-Sum test (Also known as Mann-Whitney U test)](https://github.com/estebanz01/ruby-statistics/wiki/Mann-Whitney-U-test).
+  * [Kolmogorov-Smirnov test (KS Test)](https://github.com/estebanz01/ruby-statistics/wiki/Kolmogorov-Smirnov-Test-(KS-Test)).
