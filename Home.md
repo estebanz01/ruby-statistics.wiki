@@ -29,3 +29,6 @@ Here you will find the documentation for each of the possible functions and clas
   * [Goodness of fit test (Chi squared Distribution)](https://github.com/estebanz01/ruby-statistics/wiki/Goodness-of-fit-Test-(Chi-squared-Distribution)).
   * [Wilcoxon Rank-Sum test (Also known as Mann-Whitney U test)](https://github.com/estebanz01/ruby-statistics/wiki/Mann-Whitney-U-test).
   * [Kolmogorov-Smirnov test (KS Test)](https://github.com/estebanz01/ruby-statistics/wiki/Kolmogorov-Smirnov-Test-(KS-Test)).
+
+#### Utilities
+  * [Spearman's Rank Coefficient](https://github.com/estebanz01/ruby-statistics/wiki/Spearman's-Rank-Coefficient).
