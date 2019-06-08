@@ -13,6 +13,7 @@ Here you will find the documentation for each of the possible functions and clas
   * [Negative Binomial distribution](https://github.com/estebanz01/ruby-statistics/wiki/Negative-Binomial-Distribution)
   * [Normal distribution](https://github.com/estebanz01/ruby-statistics/wiki/Normal-distribution)
   * [Standard Normal distribution](https://github.com/estebanz01/ruby-statistics/wiki/Normal-distribution#standard-normal-distribution)
+  * [Inverse Standard Normal distribution](https://github.com/estebanz01/ruby-statistics/wiki/Inverse-Standard-Normal-Distribution) (Also known as quantile function for standard normal distribution).
   * [Poisson distribution](https://github.com/estebanz01/ruby-statistics/wiki/Poisson-distribution)
   * [T-Student distribution](https://github.com/estebanz01/ruby-statistics/wiki/T-student-distribution)
   * [Continuous Uniform distribution](https://github.com/estebanz01/ruby-statistics/wiki/Continuous-Uniform-distribution)
