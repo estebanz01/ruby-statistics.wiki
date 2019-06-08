@@ -62,3 +62,16 @@ It returns a random number/sample following a Normal distribution. You can pass 
 
 # Standard Normal Distribution
 This distribution is a normal distribution with `mean = 0` and `standard_deviation = 1`. It is defined as a class that inherits from Normal distribution. It contains the same methods as the Normal distribution. The Probability Density function is an override method with the generalization of the normal PDF.
+
+You can also have the quantile function for the standard normal, by instantiating the Inverse Standard Normal Distribution, which allows you to retrieve the `Z` value based on a probability value `P`:
+
+```ruby
+2.5.1 :001 > Distribution::InverseStandardNormal.new.cumulative_function(0.3)
+ => -0.5244005132792943 
+2.5.1 :002 > Distribution::InverseStandardNormal.new.cumulative_function(0.9)
+ => 1.281551564140072 
+2.5.1 :003 > Distribution::InverseStandardNormal.new.cumulative_function(0)
+ => -Infinity 
+2.5.1 :004 > Distribution::InverseStandardNormal.new.cumulative_function(1)
+ => Infinity
+```
