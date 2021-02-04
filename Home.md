@@ -1,6 +1,9 @@
 ## Statistics gem documentation
 Here you will find the documentation for each of the possible functions and classes needed to work with the gem.
 
+### Notes:
+* If you are using `BigDecimal`, keep in mind that this gem will coerce it to `Rational`, for speed and accuracy.
+
 ## Categories
 ### Distributions
   * [Bernoulli distribution](https://github.com/estebanz01/ruby-statistics/wiki/Bernoulli-Distribution)
