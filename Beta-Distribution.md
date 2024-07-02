@@ -18,9 +18,7 @@ Keep in mind that this function is just a wrapper around `Math.incomplete_beta_f
 ### Probability Density Function
 It calculates the density for the specified value. If the value is greater than 1 or less than 0, it will default to zero.
 ```ruby
-[2] pry(main)> require 'statistics/distribution'
-=> true
-[3] pry(main)> beta_distribution = Distribution::Beta.new(2, 2)
+[3] pry(main)> beta_distribution = RubyStatistics::Distribution::Beta.new(2, 2)
 => #<Statistics::Distribution::Beta:0x007fc30a5126b8 @alpha=2.0, @beta=2.0>
 [4] pry(main)> results = [0, 0.2, 0.4, 0.6, 0.8, 1].map do |number|
 [4] pry(main)*   beta_distribution.density_function(number)
@@ -35,7 +33,7 @@ It returns the mode for the beta distribution. The mode is not defined for value
 => #<Statistics::Distribution::Beta:0x007fdfcb933610 @alpha=2.0, @beta=2.0>
 [36] pry(main)> beta_distribution.mode
 => 0.5
-[37] pry(main)> Distribution::Beta.new(0.5, 0.5).mode
+[37] pry(main)> RubyStatistics::Distribution::Beta.new(0.5, 0.5).mode
 => nil
 ```
 
