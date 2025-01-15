@@ -10,15 +10,15 @@ It returns an array that contains the chi statistic and the degrees of freedom. 
 
 ```ruby
 # Random 'expected' numbers generated from standard normal distribution
-pry(main)> expected_normal = [-0.5930114838676365, -0.4025881836528459, 1.6904562762442767, -0.6065665009474706, 2.1571589049493243]
+pry(main)> expected_normal = [1.8431602705473755, 1.5354750805480946, 2.1954111293990977, 0.8336726971380797, 0.08482558536707968, 0.5310143881809778]
 # Random 'observed' numbers generated assuming an uniform distribution
 pry(main)> observed_uniform = []
-pry(main)> 5.times { observed_uniform << rand }
+pry(main)> 6.times { observed_uniform << rand }
 pry(main)> observed_uniform
-=> [0.15229982549525445, 0.6174969765358469, 0.06408067766929659, 0.322094424510352, 0.9464338757655935]
+=> [0.8133472663590252, 0.7810839183757206, 0.3012726333220074, 0.4924476634781214, 0.6520781068814389, 0.280418598131673]
 # Chi statistic, where first value is the statistic and the second one is the degrees of freedom
 pry(main)> StatisticalTest::ChiSquaredTest.chi_statistic(expected_normal, observed_uniform)
-=> [-2.6989725859767617, 4] # [chi statistic, degrees of freedom]
+=> [[6.631528378944574, 5] # [chi statistic, degrees of freedom]
 ```
 
 ## goodness of fit test
@@ -35,8 +35,8 @@ Keep in mind that the `null` and `alternative` keys *cannot* be `true` at the sa
 ```ruby
 # Goodness of fit with alpha 0.05
 pry(main)> StatisticalTest::ChiSquaredTest.goodness_of_fit(alpha = 0.05, expected_normal, observed_uniform)
-=> {:probability=>-0.00023404003324054988, :p_value=>1.0002340400332406, :alpha=>0.05, :null=>true, :alternative=>false, :confidence_level=>0.95}
+=> {:probability=>0.9891796008014271, :p_value=>0.010820399198572916, :alpha=>0.05, :null=>false, :alternative=>true, :confidence_level=>0.95}
 # Goodness of fit with alpha 0.01
 pry(main)> StatisticalTest::ChiSquaredTest.goodness_of_fit(alpha = 0.01, expected_normal, observed_uniform)
-=> {:probability=>-0.00023404003324054988, :p_value=>1.0002340400332406, :alpha=>0.01, :null=>true, :alternative=>false, :confidence_level=>0.99}
+=> {:probability=>0.9891796008014271, :p_value=>0.010820399198572916, :alpha=>0.01, :null=>true, :alternative=>false, :confidence_level=>0.99}
 ```
