@@ -22,6 +22,7 @@ Here you will find the documentation for each of the possible functions and clas
   * [Continuous Uniform distribution](https://github.com/estebanz01/ruby-statistics/wiki/Continuous-Uniform-distribution)
   * [Weibull distribution](https://github.com/estebanz01/ruby-statistics/wiki/Weibull-distribution)
   * [Empirical distribution function (ECDF)](https://github.com/estebanz01/ruby-statistics/wiki/Empirical-Distribution-(ECDF))
+  * [Gamma distribution](https://github.com/estebanz01/ruby-statistics/wiki/Gamma-Distribution)
 
 
 ### Statistical tests
