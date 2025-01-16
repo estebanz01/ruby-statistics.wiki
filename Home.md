@@ -24,6 +24,9 @@ Here you will find the documentation for each of the possible functions and clas
   * [Empirical distribution function (ECDF)](https://github.com/estebanz01/ruby-statistics/wiki/Empirical-Distribution-(ECDF))
   * [Gamma distribution](https://github.com/estebanz01/ruby-statistics/wiki/Gamma-Distribution)
 
+### Tables
+  * [Chi Squared distribution table](https://github.com/estebanz01/ruby-statistics/wiki/Chi-Squared-Distribution-Table)
+
 
 ### Statistical tests
 #### A note about p-values
